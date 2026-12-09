@@ -9,7 +9,7 @@ Read the README and project documentation first. Keep changes focused on the exi
 ## Development
 
 - Project: Client-side Fabric Minecraft mod that automatically moves a Totem of Undying to the off-hand at a low-health threshold and restores it after recovery.
-- Stack: Java 21/25, Fabric Loader/API, Minecraft 1.21.9 through 26.3.
+- Stack: Java 21/25, Fabric Loader/API, Minecraft 1.21.9 through 26.4.
 - Build or validation: `Build the matching version directory with its included Gradle project.`
 
 ## Pull requests
