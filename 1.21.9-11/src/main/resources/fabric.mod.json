@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "autototem",
   "version": "${version}",
-  "name": "Auto Totem",
+  "name": "Auto Esref",
   "description": "An essential utility mod that automatically swaps a Totem of Undying into your off-hand based on health or a customizable keybind.",
   "authors": [
     "Noty215"
